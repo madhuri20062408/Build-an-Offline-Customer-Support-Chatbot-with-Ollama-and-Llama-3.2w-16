@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.exe
+.DS_Store
+.vscode/
+
+!eval/
